@@ -71,7 +71,7 @@ def safe_int_convert(v):
 # Sidebar sempre é renderizada para manter o seletor do colaborador
 # (Mas o CSS oculta ela na impressão física ou no PDF)
 st.sidebar.write("""
-## Cláudio Luiz dos Santos
+## Idalécio
 """ )
 
 Nome = st.sidebar.selectbox("Avaliados",df["Colab"].unique())
